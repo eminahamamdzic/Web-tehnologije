@@ -1,0 +1,26 @@
+table {
+    border-collapse: collapse;
+    font-family: sans-serif;
+    margin: 20px;
+}
+
+td, th {
+    border: 1px solid black;
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    font-weight: normal;
+}
+
+ th{
+    background-color: #CCCCCC;
+    font-weight: bold;
+}
+
+.highlight {
+    background-color: #FFF2CC;
+}
+
+.bold {
+    font-weight: bold;
+}

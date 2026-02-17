@@ -1,0 +1,21 @@
+html{
+    background-color: skyblue;
+}
+
+.naslov {
+    text-align: center;   
+  }
+.slika {
+    float: left;
+    width: 200px;
+    height: auto;
+    margin-right: 16px;
+    display: block;
+  }
+
+  .ispod {
+    margin: 0 16px 12px 0; 
+    clear: left;           
+  }
+
+ 

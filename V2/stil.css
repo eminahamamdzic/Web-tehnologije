@@ -1,0 +1,70 @@
+@import url(http://fonts.googleapis.com/css?family=Gabriela); 
+
+
+html{
+    background-color: #a7a09a 
+}
+
+
+h1{
+    font-family: "Gabriela";
+    color: green;
+    font-size: 42pt;
+    
+}
+
+#okvir{
+    background-color: #99c;
+    width: 750px;
+    margin: 0 auto; 
+
+}
+
+#zaglavlje{
+    background-color: #ddd;
+    padding : 10px;
+    
+    
+}
+
+#meni{
+    background-color: #c99 ;
+    padding : 5px;
+   
+}
+
+#meni ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+#meni li{
+    display: inline;
+
+}
+
+
+#glavni{
+background-color: #9c9 ;
+float: left;
+width: 480px;
+padding: 10px;
+box-sizing: border-box;
+ 
+}
+
+#desno{
+background-color: #c9c;
+float: right;
+width: 270px;
+padding: 10px;
+box-sizing: border-box;
+  
+}
+
+#podnozje{
+background-color:  #cc9 ;
+clear: both;
+  
+}
